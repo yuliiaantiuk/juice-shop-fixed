@@ -344,6 +344,10 @@ restoreOverwrittenFilesWithOriginals().then(() => {
   app.use('/api/Feedbacks/:id', security.isAuthorized())
   /* Users: Only POST is allowed in order to register a new user */
   app.get('/api/Users', security.isAuthorized())
+  app.post('/api/Users', (req, res, next) => {
+    if (req.body && typeof req.body === 'object') { req.body.role = 'customer' }
+    next()
+  })
   app.route('/api/Users/:id')
     .get(security.isAuthorized())
     .put(security.denyAll())

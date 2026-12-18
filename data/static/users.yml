@@ -1,6 +1,6 @@
 -
   email: admin
-  password: 'admin123'
+  password: 'flvsyscnhfnjh946'
   key: admin
   role: 'admin'
   securityQuestion:
@@ -147,7 +147,6 @@
   email: wurstbrot
   username: wurstbrot
   password: 'EinBelegtesBrotMitSchinkenSCHINKEN!'
-  totpSecret: IFTXE3SPOEYVURT2MRYGI52TKJ4HC3KH
   key: timo
   role: 'admin'
   securityQuestion:
